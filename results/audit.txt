@@ -1,0 +1,41 @@
+Eqs. 1-7, algebraic checks only
+Four-hour spacing = 69.4444444 microhertz
+Shown sample intervals = 300, 260 nHz = 0.26 microhertz
+Signal ratio for 0.01 versus 0.02 radians = 0.50002500
+
+Eqs. 8-14 and 19-22, full two-qubit calculation
+Case                       guess       P(01|policy)   XX         F       N(avg)    N(L)
+ideal                    0.55000000  0.55000000     0.994987  0.997494  0.497494  0.497494
+phase on R               0.55000000  0.55000000     0.000000  0.500000  0.000000  0.497494
+sharp, noisy report      0.55000000  0.55000000     0.000000  0.500000  0.000000  0.000000
+unentangled input        0.55000000  0.55000000     0.000000  0.500000  0.000000  0.000000
+Expected counts for 1,000 trials, columns 01 and 10
+[[275 225]
+ [225 275]]
+X agreement = 99.74937186%, disagreements per 10,000 = 25.06281
+Brier scores. Blind 0.2500, informed 0.2475, gain 0.0025
+
+Eqs. 15-18, calibrated detectors, effective decay and error correction
+f = 0.450000, hit = 0.550, signal rate = 0.45010000, posterior = 0.12219507%
+f = 0.000000, hit = 0.010, signal rate = 0.00001000, posterior = 100.00000000%
+f = 0.000010, hit = 0.010, signal rate = 0.00001999, posterior = 50.02501251%
+Final P(10) for the stipulated logical transition = 0.1999%
+
+Eq. 23, upper tails computed with SciPy, no optional stopping
+527 or more. Null 4.68436457%, power at 55% 93.22307258%
+526 or more. Null 5.33747710%
+Additional design illustrations, approximate sample sizes per arm
+Feedback 50% versus 55%, 1,565
+X mismatch 1.000000% versus 1.245616%, 28,888
+
+Eq. 24, estimates can be nonunique
+Apparent r = 0.00, XY mixture 0.000000, XY phase 0.000000
+Apparent r = 0.20, XY mixture 0.000000, XY phase -0.600000
+Apparent r = 0.75, XY mixture 0.000000, XY phase -0.968246
+Apparent r = 1.00, XY mixture 0.000000, XY phase -1.000000
+
+Joint forecast limit, derived in the report
+Maximum accuracy when XX = 0.999 is 52.235509%
+Lower bound on the sum at 55% with XX = 0.999 is 1.008001
+
+All numerical checks passed. These examples use assumed models.
