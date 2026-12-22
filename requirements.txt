@@ -1,3 +1,4 @@
 # Python 3.12 for the extended numerical audit
 numpy==2.3.5
 scipy==1.17.0
+matplotlib==3.10.8

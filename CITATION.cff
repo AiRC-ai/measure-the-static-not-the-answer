@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite the research manuscript if you use this work."
 type: software
+version: "2.0"
 title: "Measure the Static, Not the Answer"
 authors:
   - family-names: Cox

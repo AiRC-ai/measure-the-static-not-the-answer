@@ -1,0 +1,34 @@
+Seed 20261222. First three sections are numerical checks or simulations.
+10,000 random states. Maxima for rank 1 and rank 8: 0.9775111 0.2392888
+1,836 phase/strength settings. Largest absolute residual 9.99e-16
+2,142 decay, efficiency and source-side combinations verified.
+
+Synthetic trials per setting: 100000
+model       true_p   blind    XX         XY         S       observed_p    S_raw    CI_low   CI_high
+ideal        0.5500  0.5000   0.994987   0.000000  1.000000    0.54868    1.00022  0.99725  1.00320
+phase_pi_2   0.5500  0.5000   0.000000  -0.994987  1.000000    0.55139    1.00080  0.99766  1.00401
+sharp_noisy  0.5500  0.5000   0.000000   0.000000  0.010000    0.55088    0.01036  0.00888  0.01210
+B_count      0.5500  0.5000   0.948683   0.000000  0.910000    0.55133    0.91319  0.90712  0.91930
+B_half_eff   0.5250  0.5000   0.948683   0.000000  0.902500    0.52636    0.90243  0.89705  0.90785
+A_count      0.5500  0.5500   0.948683   0.000000  0.910000    0.54981    0.90985  0.90376  0.91599
+
+20,000 simulated data sets per row. CI is per triple.
+case            n     naive>1    lower>1    mean raw   corrected
+ideal          1000    11671          2    1.001999   0.999999
+ideal          5000    10832          7    1.000452   1.000052
+ideal         10000    10387         10    1.000164   0.999964
+ideal         20000    10378          6    1.000103   1.000003
+ideal         50000    10197          7    1.000035   0.999995
+mismatch       1000    18918          1    1.010053   1.008061
+mismatch       5000    19978       3047    1.008416   1.008018
+mismatch      10000    20000      12253    1.008212   1.008013
+mismatch      20000    20000      19569    1.008087   1.007987
+mismatch      50000    20000      20000    1.008046   1.008006
+
+Published photon counts, post hoc setting selection. Six-coordinate family.
+settings 020 100 110 matches 2693 1550 1419 trials 2739 2940 2727
+means 0.9664111 0.0544218 0.0407041 S=0.9385690, adjusted=0.9378394, interval [0.9048401, 0.9754395]
+sensitivity, substituting y=0,1 in AC: 0.9259157 0.9193336
+settings 121 001 011 matches 1444 2386 2311 trials 2844 2842 2861
+means 0.0154712 0.6790992 0.6155190 S=0.8402788, adjusted=0.8395203, interval [0.7420720, 0.9420951]
+sensitivity, substituting y=0,1 in AC: 0.8402231 0.8415929
